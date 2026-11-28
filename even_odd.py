@@ -3,6 +3,7 @@ def check_even_odd(number):
         return "Even"
     else:
         return "Odd"
+
 num = 10
 result = check_even_odd(num)
 
