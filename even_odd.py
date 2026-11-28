@@ -1,10 +1,13 @@
-def check_even_odd(number):
+def check_odd(number):
     if number % 2 == 1:
-        return "Even"
+        return True
     else:
-        return "Odd"
+        return False
 
 num = 10
-result = check_even_odd(num)
+result = check_odd(num)
 
-print(f"{num} is {result}")
+if result:
+    print(f'{num} is Odd')
+else:
+    print(f'{num} is Even')
